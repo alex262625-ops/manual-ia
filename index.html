@@ -4,16 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Domina la IA Sin Pagar - Guía Práctica + 2 Bonos</title>
+  <meta name="description" content="Aprende a crear textos, diseños y videos para TikTok e Instagram usando solo herramientas gratuitas. Guía PDF + 2 bonos con acceso inmediato.">
   <style>
     :root {
       --bg: #0f172a;
       --card: #1e293b;
+      --card-soft: #243247;
       --text: #f8fafc;
       --muted: #94a3b8;
       --accent: #10b981;
       --accent-hover: #059669;
       --crypto: #f59e0b;
       --whatsapp: #25d366;
+      --danger: #f87171;
+      --border: #475569;
     }
     * {
       box-sizing: border-box;
@@ -28,7 +32,7 @@
       padding: 20px;
     }
     .container {
-      max-width: 680px;
+      max-width: 760px;
       margin: 0 auto;
     }
     header {
@@ -56,36 +60,86 @@
       color: var(--muted);
       font-size: 1.1rem;
       margin-bottom: 25px;
+      max-width: 640px;
+      margin-left: auto;
+      margin-right: auto;
     }
-    .mockup-box {
+    .product-hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: center;
       background: linear-gradient(135deg, #1e293b, #334155);
-      border: 2px solid #475569;
+      border: 2px solid var(--border);
       border-radius: 16px;
-      padding: 35px 20px;
-      text-align: center;
+      padding: 24px;
       margin-bottom: 30px;
-      box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.35);
     }
-    .mockup-title {
-      font-size: 1.5rem;
-      font-weight: 800;
+    @media (min-width: 700px) {
+      .product-hero {
+        grid-template-columns: 320px 1fr;
+      }
+    }
+    .product-hero img {
+      width: 100%;
+      max-width: 340px;
+      margin: 0 auto;
+      display: block;
+      border-radius: 14px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .product-points h2 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
       color: #fff;
-      margin-bottom: 8px;
     }
-    .mockup-tag {
+    .product-points p {
+      color: #cbd5e1;
+      margin-bottom: 14px;
+    }
+    .mini-list {
+      list-style: none;
+      margin-bottom: 16px;
+    }
+    .mini-list li {
+      margin-bottom: 10px;
+      padding-left: 26px;
+      position: relative;
+      color: #e2e8f0;
+    }
+    .mini-list li::before {
+      content: "✓";
       color: var(--accent);
-      font-weight: 600;
-      font-size: 0.95rem;
+      font-weight: 800;
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+    .hero-note {
+      font-size: 0.92rem;
+      color: #d1fae5;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      padding: 10px 12px;
+      border-radius: 10px;
     }
     .section {
       background: var(--card);
       border-radius: 14px;
       padding: 25px;
       margin-bottom: 25px;
+      border: 1px solid rgba(255,255,255,0.03);
     }
     h2 {
       font-size: 1.35rem;
       margin-bottom: 18px;
+      color: #fff;
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin-bottom: 10px;
       color: #fff;
     }
     ul.checklist {
@@ -95,9 +149,10 @@
       margin-bottom: 14px;
       padding-left: 28px;
       position: relative;
+      color: #e2e8f0;
     }
     ul.checklist li::before {
-      content: "✔";
+      content: "✓";
       color: var(--accent);
       font-weight: bold;
       position: absolute;
@@ -108,31 +163,85 @@
       border-left: 4px solid var(--crypto);
       padding: 15px;
       border-radius: 8px;
-      margin-top: 15px;
+      margin-top: 18px;
+      color: #fde68a;
     }
-    .price-card {
-      background: var(--card);
-      border: 2px solid var(--accent);
-      border-radius: 16px;
-      padding: 30px 25px;
+    .bonus-box strong {
+      color: #fef3c7;
+    }
+    .who-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 700px) {
+      .who-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .who-card {
+      background: var(--card-soft);
+      border-radius: 12px;
+      padding: 18px;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+    .who-card.yes {
+      border-top: 3px solid var(--accent);
+    }
+    .who-card.no {
+      border-top: 3px solid #fb7185;
+    }
+    .who-card ul {
+      list-style: none;
+    }
+    .who-card li {
+      margin-bottom: 10px;
+      padding-left: 24px;
+      position: relative;
+      color: #dbe4f0;
+      font-size: 0.96rem;
+    }
+    .who-card.yes li::before {
+      content: "•";
+      color: var(--accent);
+      font-weight: 900;
+      position: absolute;
+      left: 4px;
+      font-size: 1.2rem;
+      line-height: 1.1;
+    }
+    .who-card.no li::before {
+      content: "•";
+      color: #fb7185;
+      font-weight: 900;
+      position: absolute;
+      left: 4px;
+      font-size: 1.2rem;
+      line-height: 1.1;
+    }
+    .faq-item {
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+      padding: 14px 0;
+    }
+    .faq-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .faq-item:first-of-type {
+      padding-top: 0;
+    }
+    .faq-q {
+      font-weight: 700;
+      color: #f1f5f9;
+      margin-bottom: 6px;
+    }
+    .faq-a {
+      color: #cbd5e1;
+      font-size: 0.96rem;
+    }
+    .cta-inline {
       text-align: center;
-      margin-bottom: 30px;
-    }
-    .old-price {
-      text-decoration: line-through;
-      color: var(--muted);
-      font-size: 1.1rem;
-    }
-    .current-price {
-      font-size: 3rem;
-      font-weight: 800;
-      color: #fff;
-      margin: 5px 0 15px;
-    }
-    .current-price span {
-      font-size: 1rem;
-      font-weight: 400;
-      color: var(--muted);
+      margin: -5px 0 25px;
     }
     .btn {
       display: block;
@@ -144,6 +253,7 @@
       font-size: 1.05rem;
       margin-bottom: 12px;
       transition: transform 0.15s ease, opacity 0.15s ease;
+      text-align: center;
     }
     .btn:hover {
       transform: translateY(-2px);
@@ -162,10 +272,68 @@
       border: 2px solid var(--whatsapp);
       color: var(--whatsapp);
     }
+    .btn-mid {
+      max-width: 420px;
+      margin: 18px auto 0;
+    }
+    .price-card {
+      background: var(--card);
+      border: 2px solid var(--accent);
+      border-radius: 16px;
+      padding: 30px 25px;
+      text-align: center;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+    .old-price {
+      text-decoration: line-through;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+    .current-price {
+      font-size: 3rem;
+      font-weight: 800;
+      color: #fff;
+      margin: 5px 0 10px;
+    }
+    .current-price span {
+      font-size: 1rem;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .price-benefit {
+      margin-bottom: 20px;
+      color: #cbd5e1;
+    }
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 14px;
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+    .trust-row span {
+      background: rgba(148, 163, 184, 0.08);
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.12);
+    }
     .guarantee {
       font-size: 0.85rem;
       color: var(--muted);
-      margin-top: 15px;
+      margin-top: 10px;
+    }
+    .crypto-note {
+      font-size: 0.85rem;
+      color: #fde047;
+      background: rgba(245, 158, 11, 0.12);
+      padding: 10px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      border: 1px dashed rgba(245, 158, 11, 0.4);
+      text-align: left;
     }
     footer {
       text-align: center;
@@ -184,11 +352,21 @@
       <p class="subtitle">Aprende paso a paso cómo generar textos, diseños y videos para TikTok e Instagram sin pagar $20/mes en herramientas caras.</p>
     </header>
 
-    <!-- Vista previa visual del producto -->
-     <div style="text-align: center; margin-bottom: 30px;">
-   <img src="portada.jpg" alt="Portada Domina la IA Sin Pagar" style="max-width: 320px; width: 100%; border-radius: 16px; box-shadow: 0 15px 30px rgba(0,0,0,0.5);">
- </div>
-
+    <!-- Producto / mockup visible -->
+    <div class="product-hero">
+      <img src="portada.jpg" alt="Portada de la guía Domina la IA Sin Pagar">
+      <div class="product-points">
+        <h2>Todo lo que necesitas para empezar hoy</h2>
+        <p>Una guía práctica para crear contenido con IA usando herramientas 100% gratuitas, incluso si estás empezando desde cero.</p>
+        <ul class="mini-list">
+          <li>Guía PDF paso a paso</li>
+          <li>2 bonos descargables incluidos</li>
+          <li>Enfoque en TikTok e Instagram (sin mostrar la cara)</li>
+          <li>Prompts y plan de acción listos para usar</li>
+        </ul>
+        <div class="hero-note">Empieza hoy a crear contenido con IA sin pagar herramientas.</div>
+      </div>
+    </div>
 
     <!-- Qué incluye el producto -->
     <div class="section">
@@ -205,40 +383,107 @@
         1. Checklist con enlaces directos a las 15 mejores IA gratuitas.<br>
         2. Calendario editable con 30 ideas de contenido listas para grabar.
       </div>
+
+      <a href="#comprar" class="btn btn-primary btn-mid">Quiero empezar sin pagar herramientas</a>
     </div>
 
-          <!-- Sección de precios y botones de pago -->
+    <!-- Para quién es / no es -->
+    <div class="section">
+      <h2>¿Esta guía es para ti?</h2>
+      <div class="who-grid">
+        <div class="who-card yes">
+          <h3>Sí es para ti si...</h3>
+          <ul>
+            <li>Quieres crear contenido para TikTok o Instagram sin pagar herramientas.</li>
+            <li>Estás empezando desde cero y quieres pasos claros.</li>
+            <li>Quieres publicar sin mostrar tu cara.</li>
+            <li>Prefieres prompts y ejemplos listos para copiar y pegar.</li>
+          </ul>
+        </div>
+        <div class="who-card no">
+          <h3>No es para ti si...</h3>
+          <ul>
+            <li>Buscas resultados “mágicos” sin aplicar lo aprendido.</li>
+            <li>Ya dominas herramientas avanzadas de IA y no necesitas lo básico.</li>
+            <li>No planeas publicar contenido ni poner en práctica el plan.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="section">
+      <h2>Preguntas frecuentes</h2>
+
+      <div class="faq-item">
+        <p class="faq-q">¿Cómo recibo el PDF y los bonos?</p>
+        <p class="faq-a">Recibes acceso al PDF y a los 2 bonos descargables después de confirmar tu pago.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">¿Cuánto tarda la entrega?</p>
+        <p class="faq-a">La entrega es digital e inmediata tras confirmar el pago. Si pagas con USDT/cripto, la entrega se realiza al confirmar tu comprobante por WhatsApp.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">¿Necesito experiencia previa?</p>
+        <p class="faq-a">No. La guía está pensada para principiantes y explica el proceso paso a paso.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">¿Tengo que pagar herramientas para aplicar lo que enseña?</p>
+        <p class="faq-a">No. La guía se basa en herramientas gratuitas como Gemini, Qwen, CapCut y Canva.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">¿Funciona si no quiero mostrar mi cara?</p>
+        <p class="faq-a">Sí. Incluye un método para crear videos tipo Reel/TikTok sin mostrar la cara.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">¿Hay reembolsos?</p>
+        <p class="faq-a">No hay reembolso porque, al ser un producto digital, no se ofrecen reembolsos una vez entregado.</p>
+      </div>
+    </div>
+
+    <div class="cta-inline">
+      <p style="color:#cbd5e1; margin-bottom:10px;">Empieza hoy a crear contenido con IA sin pagar herramientas caras.</p>
+      <a href="#comprar" class="btn btn-primary btn-mid">Ir a la oferta</a>
+    </div>
+
+    <!-- Sección de precios y botones de pago -->
     <div class="price-card" id="comprar">
       <p class="old-price">Precio normal: $59.00 USD</p>
       <div class="current-price">$29.99 <span>USD (Pago único)</span></div>
-      <p style="margin-bottom: 20px; color: #cbd5e1;">Acceso inmediato al PDF y los 2 bonos descargables.</p>
+      <p class="price-benefit">Acceso inmediato al PDF y los 2 bonos descargables. Empieza hoy sin pagar herramientas.</p>
 
-      <!-- BOTÓN 1: PAYHIP (Cambia el enlace cuando tengas tu cuenta) -->
+      <!-- BOTÓN 1: PAYHIP -->
       <a href="https://payhip.com/b/cO9wF" target="_blank" class="btn btn-primary">
         💳 Pagar con PayPal / Tarjeta ($29.99)
       </a>
 
-      <!-- BOTÓN 2: NOWPAYMENTS (Listo y conectado) -->
+      <!-- BOTÓN 2: NOWPAYMENTS -->
       <a href="https://nowpayments.io/payment/?iid=4851976026" target="_blank" class="btn btn-crypto" style="margin-bottom: 8px;">
         🪙 Pagar con USDT / Cripto ($29.99)
       </a>
 
       <!-- NOTA DE ENTREGA PARA PAGOS CRIPTO -->
-      <p style="font-size: 0.85rem; color: #fde047; background: rgba(245, 158, 11, 0.12); padding: 10px; border-radius: 8px; margin-bottom: 16px; border: 1px dashed rgba(245, 158, 11, 0.4);">
+      <p class="crypto-note">
         ⚠️ <strong>¿Pagaste con USDT/Cripto?</strong> Haz clic en el botón de WhatsApp de abajo y envíanos tu captura para entregarte el PDF al instante.
       </p>
 
-      <!-- BOTÓN 3: WHATSAPP (Listo y conectado) -->
+      <!-- BOTÓN 3: WHATSAPP -->
       <a href="https://wa.me/584248159394" target="_blank" class="btn btn-whatsapp">
         💬 Pagar o enviar comprobante por WhatsApp
       </a>
 
-
-
-      <p class="guarantee">🔒 Entrega digital inmediata tras confirmar tu pago.</p>
+      <div class="trust-row">
+        <span>🔒 Pago seguro</span>
+        <span>⚡ Acceso inmediato</span>
+        <span>💬 Soporte por WhatsApp</span>
+      </div>
+      <p class="guarantee">Entrega digital inmediata tras confirmar tu pago.</p>
     </div>
-
-
 
     <footer>
       <p>© 2026 Domina la IA Sin Pagar. Todos los derechos reservados.</p>
